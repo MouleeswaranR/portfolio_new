@@ -25,7 +25,7 @@ const internships = [
     type: 'On-site',
     color: 'from-violet-600 to-purple-500',
     emoji: '💻',
-    certificate: null,
+    certificate: '/assets/Mouleeswaran R_Azhizen_Completion_Certificate.png',
     points: [
       'Delivered 2+ customized portfolio websites, improving user engagement by 20% through client-aligned UI/UX design.',
       'Optimized front-end and back-end integration, reducing page load time by 30% and improving overall application performance.',

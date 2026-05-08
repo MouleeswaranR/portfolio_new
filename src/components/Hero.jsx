@@ -147,7 +147,7 @@ export default function Hero() {
             >
               View Projects
             </button>
-            <a href="/assets/Mouleeswaran_Resume.pdf" download className="btn-outline">
+            <a href="/assets/MouleeswaranR 2.pdf" download className="btn-outline">
               Download Resume ↓
             </a>
           </motion.div>
@@ -195,7 +195,7 @@ export default function Hero() {
             {/* Photo container */}
             <div className="relative w-72 h-72 md:w-80 md:h-80 rounded-full overflow-hidden border-2 glow-purple animate-float" style={{borderColor:'rgba(181,137,90,0.38)'}}>
               <img
-                src="/assets/Mouleeswaran_image.jpeg"
+                src="/assets/mouleeswaran.png"
                 alt="Mouleeswaran R"
                 className="w-full h-full object-cover object-center"
               />

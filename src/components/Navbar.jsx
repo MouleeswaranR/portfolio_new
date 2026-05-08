@@ -60,7 +60,7 @@ export default function Navbar() {
 
           {/* CTA */}
           <a
-            href="/assets/Mouleeswaran_Resume.pdf"
+            href="/assets/MouleeswaranR 2.pdf"
             download
             className="hidden md:flex btn-primary text-sm items-center gap-2"
           >
@@ -93,7 +93,7 @@ export default function Navbar() {
                     {l}
                   </button>
                 ))}
-                <a href="/assets/Mouleeswaran_Resume.pdf" download
+                <a href="/assets/MouleeswaranR 2.pdf" download
                   className="btn-primary text-center">Resume ↓</a>
               </div>
             </motion.div>
